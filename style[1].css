@@ -1,0 +1,15 @@
+body {
+  background-color: lightblue;
+}
+
+h1, h3 {
+  text-align: center;
+}
+
+.box {
+  border: 2px solid black;
+  padding: 10px;
+  background-color: #dbe9f6;
+
+}
+
